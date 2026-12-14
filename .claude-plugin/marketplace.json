@@ -1,0 +1,5 @@
+{
+  "name": "pixel-aquarium",
+  "owner": { "name": "hamzamobaideen-ctrl" },
+  "plugins": [{ "name": "pixel-aquarium", "source": "./" }]
+}
